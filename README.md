@@ -169,13 +169,13 @@ GO
 
 ### 2. Ejecutar el Backend (.NET)
 
-1. Navega a la carpeta del servidor:
+1. **Navega a la carpeta del servidor:**
 
 ```bash
 cd PowerMas.API
 ```
 
-2. Asegúrate de que la cadena de conexión en appsettings.json apunte a tu SQL Server local:
+2. **Asegúrate de que la cadena de conexión en appsettings.json apunte a tu SQL Server local:**
 
 ```json
 "ConnectionStrings": {
@@ -183,42 +183,64 @@ cd PowerMas.API
 }
 ```
 
-3. Ejecuta el proyecto:
+3. **Ejecuta el proyecto:**
 
 ```bash
 dotnet run
 ```
 
-4. El servidor iniciará en: http://localhost:5112 (Swagger disponible en /swagger).
+4. **El servidor iniciará en: http://localhost:5112 (Swagger disponible en /swagger).**
 
 ### 3. Ejecutar el Frontend (React)
 
-1. Abre una nueva terminal y navega a la carpeta web:
+1. **Abre una nueva terminal y navega a la carpeta web:**
 
 ```bash
 cd PowerMas.Web
 ```
 
-2. Instala las dependencias:
+2. **Instala las dependencias:**
 
 ```bash
 npm install
 ```
 
-3. Levanta el entorno de desarrollo:
+3. **Levanta el entorno de desarrollo:**
 
 ```bash
 npm npm run dev
 ```
 
-4. Abre tu navegador en: http://localhost:5173
+4. **Abre tu navegador en: http://localhost:5173**
+
+---
 
 ## 📸 Capturas de Pantalla
 
-### Dashboard (Desktop)
+### 💻 Dashboard Principal (Desktop)
+Vista general del sistema con tabla de datos, indicadores de estado y acciones CRUD.
+![Dashboard Desktop](screenshots/desktop.png)
+![Dashboard Desktop](screenshots/desktop2.png)
 
-### Vista Móvil Responsive
+### 📱 Diseño Responsive (Mobile First)
+Adaptación inteligente mediante *Scroll Horizontal* y componentes apilados para una experiencia fluida en móviles.
+![Vista Móvil](screenshots/mobile.png)
+![Vista Móvil](screenshots/mobile2.png)
 
-### Validación Condicional
+### 🛡️ Validación Condicional (Input Masking)
+El formulario detecta las reglas del documento (DNI: 8 dígitos, Pasaporte: 12 caracteres) y bloquea entradas inválidas en tiempo real.
+![Validación](screenshots/validacion.png)
+![Validación](screenshots/validacion2.png)
+![Validación](screenshots/validacion3.png)
 
-### Hecho por **Jean Paul Idme Romo** - https://www.linkedin.com/in/jean-paul-idme-romo-a67582373/
+---
+
+## 👨‍💻 Autor
+
+**Jean Paul Idme Romo**
+* 💼 **Rol:** Software Developer (.NET / React)
+* 🔗 **LinkedIn:** [Visitar Perfil Profesional](https://www.linkedin.com/in/jean-paul-idme-romo-a67582373/)
+* 📧 **Email:** idmeromojeanpaul@gmail.com
+
+---
+*Este proyecto fue desarrollado como parte de un reto técnico para demostrar competencias en desarrollo Full Stack moderno.*
